@@ -1,0 +1,78 @@
+{
+  "name": "tick-ket",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@10",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "opennext-build": "TMPDIR=/tmp npx @opennextjs/aws build",
+    "start": "next start",
+    "lint": "eslint",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@coinbase/wallet-sdk": "^4.3.7",
+    "@gemini-wallet/core": "^0.3.2",
+    "@hookform/resolvers": "^5.2.2",
+    "@metamask/sdk": "^0.34.0",
+    "@radix-ui/react-dialog": "^1.1.15",
+    "@radix-ui/react-popover": "^1.1.15",
+    "@radix-ui/react-switch": "^1.2.6",
+    "@radix-ui/react-tooltip": "^1.2.8",
+    "@reown/appkit": "^1.8.14",
+    "@reown/appkit-adapter-wagmi": "^1.8.14",
+    "@solana/kit": "^5.5.1",
+    "@tanstack/react-query": "^5.90.11",
+    "@types/canvas-confetti": "^1.9.0",
+    "@walletconnect/ethereum-provider": "^2.23.0",
+    "axios": "^1.13.4",
+    "canvas-confetti": "^1.9.4",
+    "clsx": "^2.1.1",
+    "date-fns": "^4.1.0",
+    "framer-motion": "^12.23.24",
+    "lucide-react": "^0.555.0",
+    "next": "^16.1.6",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.2.0",
+    "react-day-picker": "^9.11.3",
+    "react-dom": "^19.2.0",
+    "react-dropzone": "^14.3.8",
+    "react-hook-form": "^7.67.0",
+    "recharts": "^3.5.1",
+    "sonner": "^2.0.7",
+    "tailwind-merge": "^3.4.0",
+    "viem": "^2.40.3",
+    "wagmi": "^3.0.2",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@opennextjs/aws": "^3.9.14",
+    "@tailwindcss/forms": "^0.5.10",
+    "@tailwindcss/postcss": "^4",
+    "@tailwindcss/typography": "^0.5.19",
+    "@types/node": "^20",
+    "@types/qrcode.react": "^3.0.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.5",
+    "eslint-config-prettier": "^10.1.8",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7",
+    "porto": "^0.2.37",
+    "prettier": "^3.7.3",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md,css}": [
+      "prettier --write"
+    ]
+  }
+}
+   
