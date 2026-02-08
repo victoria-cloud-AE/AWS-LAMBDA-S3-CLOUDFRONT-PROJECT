@@ -110,7 +110,7 @@ User Request
            │   to Client   │
            └───────────────┘
 ```
-![alt text](<Screenshot 2026-02-06 124408.png>)
+
 ## Technology Stack
 
 ### Frontend Technologies
